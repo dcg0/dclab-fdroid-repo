@@ -13,8 +13,9 @@ https://mmesudo.github.io/ROJO-INSTALACIONES-/
 </p>
 
 <p align="center">
-  <strong>Aplicaciones de código abierto · Hecho en DC LAB</strong><br>
+  <strong>Aplicación Android · Hecha en DC LAB</strong><br>
   Estado: el índice F-Droid aún no contiene aplicaciones publicadas
+  La licencia del APK todavía no está declarada en este repositorio.
 </p>
 
 ---
@@ -22,7 +23,7 @@ https://mmesudo.github.io/ROJO-INSTALACIONES-/
 <p align="center">
   <img src="https://img.shields.io/badge/Repositorio-Activo-green?style=for-the-badge&logo=files" alt="Activo"/>
   <img src="https://img.shields.io/badge/Plataforma-Android-green?style=for-the-badge&logo=android" alt="Android"/>
-  <img src="https://img.shields.io/badge/Licencia-C%C3%B3digo%20Abierto-blue?style=for-the-badge" alt="Licencia"/>
+  <img src="https://img.shields.io/badge/Licencia-Pendiente-yellow?style=for-the-badge" alt="Licencia pendiente"/>
   <img src="https://img.shields.io/badge/F--Droid-Pendiente-yellow?style=for-the-badge&logo=fdroid" alt="F-Droid pendiente"/>
 </p>
 
